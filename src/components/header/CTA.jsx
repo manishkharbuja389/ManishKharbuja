@@ -1,10 +1,10 @@
 import React from "react";
-// import CV from "../../assets/my-image2.jpg";
+// import CV from "./Manish_Kharbuja.pdf";
 
 export default function CTA() {
   return (
     <div className="cta">
-      {/* <a href={CV} download className="btn">
+      {/* <a href={CV} download="Manish_Kharbuja.pdf" className="btn">
         Download
       </a> */}
       {/* <a className="btn">Download CV</a> */}
