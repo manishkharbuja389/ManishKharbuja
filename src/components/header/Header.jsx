@@ -10,7 +10,7 @@ export default function Header() {
       <div className="container header__container">
         <h5>Hello, I'm</h5>
         <h1>Manish Kharbuja</h1>
-        <h5 className="text-light">Computer Engineer</h5>
+        <h5 className="text-light">Data Engineer</h5>
         <CTA />
         <HeaderSocials />
 

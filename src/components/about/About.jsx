@@ -33,24 +33,24 @@ export default function About() {
             <article className="about__card">
               <BsPcDisplay className="about__icon" />
               <h5>Working At</h5>
-              <small>Infinite Computer Solutions Nepal</small>
+              <small>Cedargate Nepal</small>
             </article>
 
             <article className="about__card">
               <TfiWorld className="about__icon" />
-              <h5>Domains</h5>
+              <h5>Previously worked at</h5>
               <small>
                 <ul>
-                  <li>US Healthcare Data Analytics</li>
-                  <li>PL/SQL</li>
-                  <li>Frontend Development</li>
+                  <li>Cloudfactory Nepal</li>
+                  <li>Cotiviti Nepal</li>
+                  <li>Infinite Computer Solutions Nepal</li>
                 </ul>
               </small>
             </article>
           </div>
           <p>
             I'm a <b>Computer Engineer</b> graduated from Khwopa Engineering
-            College. As a software engineer with 2 years of experience, I
+            College. As a data engineer with 4 years of experience, I
             specialize in US Healthcare data and in transforming complex data
             sets into actionable insights that drive strategic decision-making.
             Proficient in tools such as SQL, Python and Excel, I excel in data

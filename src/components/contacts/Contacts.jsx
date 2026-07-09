@@ -2,6 +2,7 @@ import React from "react";
 import "./contacts.css";
 import { MdOutlineEmail } from "react-icons/md";
 import { useRef } from "react";
+import { FiPhone } from "react-icons/fi";
 // import emailjs from '@emailjs/browser';
 
 export default function Contacts() {
@@ -28,17 +29,29 @@ export default function Contacts() {
             <h5>manish.kharbuja389@gmail.com</h5>
             <a href="mailto:manish.kharbuja389@gmail.com">Send a message</a>
           </article>
+          
+        </div>
+        <div className="contact__options">
+        <article className="contact__option">
+          <FiPhone className="contact__option-icon" />
+          <h4>Phone</h4>
+          <h5>+977 9860162514</h5>
+          <a href="tel:+9779860162514">
+          Call Me
+          </a>
+          </article>
         </div>
 
-        <form ref={form}>
+      
+        {/* <form ref={form}>
           <input
             type="text"
             name="name"
             placeholder="Your Full Name"
             required
-          />{" "}
+          />{" "} */}
           {/* client side validation */}
-          <input type="email" name="email" placeholder="Your Email" required />
+          {/* <input type="email" name="email" placeholder="Your Email" required />
           <textarea
             name="message"
             rows="7"
@@ -48,7 +61,7 @@ export default function Contacts() {
           <button type="submit" className="btn btn-primary">
             Send Message
           </button>
-        </form>
+        </form> */}
       </div>
     </section>
   );
